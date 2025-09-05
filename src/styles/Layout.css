@@ -1,0 +1,20 @@
+.layout {
+    display: flex;
+    flex-direction: column;
+    height: 100vh;
+}
+
+
+.layout-body {
+    display: flex;
+    flex: 1;
+}
+
+
+.layout-main {
+    flex: 1;
+    padding: 24px;
+    overflow-y: auto;
+    background: linear-gradient(135deg, #0f1324 0%, #11194F 100%);
+    color: var(--text);
+}

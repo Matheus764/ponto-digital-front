@@ -1,0 +1,38 @@
+.topbar {
+    height: 56px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: #0f1324;
+    padding: 0 20px;
+    color: var(--text);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+
+.topbar-brand {
+    font-weight: 700;
+}
+
+
+.topbar-user {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+}
+
+
+.topbar-user button {
+    background: transparent;
+    border: 1px solid var(--brand);
+    color: var(--text);
+    border-radius: 10px;
+    padding: 4px 12px;
+    cursor: pointer;
+}
+
+
+.topbar-user button:hover {
+    background: var(--brand);
+    color: #111;
+}

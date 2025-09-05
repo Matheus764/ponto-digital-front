@@ -1,0 +1,59 @@
+.sidebar {
+    width: 200px;
+    background: #161a2f;
+    color: var(--muted);
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    padding-top: 20px;
+    border-right: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.sidebar nav ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.sidebar nav li {
+    padding: 12px 18px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    cursor: pointer;
+    transition: background 0.2s ease;
+}
+
+.sidebar nav li:hover {
+    background: rgba(255, 255, 255, 0.05);
+    color: var(--text);
+}
+
+.sidebar nav li.logout {
+    color: #ff6b6b;
+    margin-top: 12px;
+}
+
+.sidebar nav li.logout:hover {
+    background: rgba(255, 255, 255, 0.05);
+    color: #fff;
+}
+
+/* Rodapé inferior */
+.sidebar-footer {
+    padding: 16px;
+    border-top: 1px solid rgba(255, 255, 255, 0.08);
+    font-size: 13px;
+    color: var(--muted);
+}
+
+.sidebar-footer .user-info {
+    font-weight: 600;
+    margin-bottom: 4px;
+    color: var(--text);
+}
+
+.sidebar-footer .version {
+    font-size: 11px;
+    opacity: 0.7;
+}
